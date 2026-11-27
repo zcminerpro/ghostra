@@ -5,7 +5,7 @@
 <p align="center"><b>Private payments on Robinhood Chain.</b><br>
 One link. A new address for every payment. Withdrawals that pay their own gas.</p>
 
-<p align="center"><a href="https://ghostra.xyz">ghostra.xyz</a></p>
+<p align="center"><a href="https://ghostra.xyz">ghostra.xyz</a> · <a href="https://x.com/useghostra">@useghostra</a></p>
 
 ---
 
@@ -118,7 +118,7 @@ brand/               logo
 
 Early and unaudited. The cryptography follows a public standard and the contracts are shared, but the GHOSTRA code is new. Start with small amounts.
 
-The only official `$GHOSTRA` contract address is the one published on ghostra.xyz and by the official GHOSTRA account on X. GHOSTRA is not affiliated with Robinhood Markets.
+The only official `$GHOSTRA` contract address is the one published on ghostra.xyz and by [@useghostra](https://x.com/useghostra) on X. GHOSTRA is not affiliated with Robinhood Markets.
 
 ## License
 
