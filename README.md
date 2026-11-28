@@ -118,7 +118,7 @@ brand/               logo
 
 Early and unaudited. The cryptography follows a public standard and the contracts are shared, but the GHOSTRA code is new. Start with small amounts.
 
-The only official `$GHOSTRA` contract address is the one published on ghostra.xyz and by [@useghostra](https://x.com/useghostra) on X. GHOSTRA is not affiliated with Robinhood Markets.
+`$GHOSTRA` on Pons: [`0xc15e531246dd7278cbf89cd454789429c59bd40e`](https://robinhoodchain.blockscout.com/token/0xc15e531246dd7278cbf89cd454789429c59bd40e). This is the only official contract address, as published on ghostra.xyz and by [@useghostra](https://x.com/useghostra) on X. GHOSTRA is not affiliated with Robinhood Markets.
 
 ## License
 
